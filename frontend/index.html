@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Reminder 💧</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+</head>
+<body>
+    <div class="container">
+        <h1>💧 Water Reminder</h1>
+        <p>Напоминания пить воду с пушами на телефон</p>
+        
+        <div class="status" id="status">
+            🔄 Проверка...
+        </div>
+        
+        <div class="reminder-settings">
+            <label>📅 Интервал (минуты):</label>
+            <input type="number" id="interval" value="30" min="1" max="120">
+            <button id="startReminderBtn">✅ Запустить напоминания</button>
+            <button id="stopReminderBtn" disabled>⏹️ Остановить</button>
+        </div>
+        
+        <div class="info">
+            <p id="pushStatus">🔕 Push-уведомления: не подключены</p>
+            <button id="enablePushBtn">🔔 Включить push</button>
+        </div>
+        
+        <div class="log" id="log">
+            <h3>📋 Лог событий:</h3>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+﻿body {
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+h1 { text-align: center; color: #333; }
+.status {
+    padding: 10px;
+    border-radius: 10px;
+    background: #f0f0f0;
+    margin: 15px 0;
+}
+.reminder-settings {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+button {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#startReminderBtn { background: #28a745; color: white; }
+#stopReminderBtn { background: #dc3545; color: white; }
+#enablePushBtn { background: #007bff; color: white; margin-top: 10px; }
+.log {
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    font-size: 14px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+.log-entry { padding: 5px; border-bottom: 1px solid #eee; }
